@@ -58,7 +58,7 @@ Six floor plans, each given to a fresh agent that knew only this skill and the d
 
 A room counts if every corner is within 6 cm of the right place, a door or window if it is within 12 cm, has the right width and swings the right way, and furniture if it is within 30 cm. The first four ran on a slightly earlier version than the last two.
 
-Tested on Windows with Chrome. The finished pages were also tried in Firefox and in the browser engine of Safari, and on a simulated phone.
+The skill is tested on Windows with a graphics chip, and on Windows, Linux and macOS without one (GitHub's test machines). The finished pages were also tried in Firefox, in the browser engine of Safari and on a simulated phone. A real Mac, iPhone or Android phone has not been tried yet: reports are welcome.
 
 ## Limits
 

@@ -10,7 +10,8 @@ jobs:
           - { os: macos-latest, node: 24 }
           - { os: windows-latest, node: 24 }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 30
+    timeout-minutes: 45
+    env: { WALK_SOFTWARE: 1 }                  # these machines have no graphics chip of their own
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

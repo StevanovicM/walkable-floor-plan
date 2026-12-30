@@ -54,7 +54,7 @@ async function build(file, out) {
   for (let attempt = 1; ; attempt++) {
     const { lines, problems } = await produce(plan, home, file, out, attempt > 2 || undefined);
     // the connection to the graphics chip can break, when another program keeps it busy for example
-    if (attempt < 3 && [...problems].some(p => /graphics lost|VALIDATE_STATUS false|context was destroyed|navigated or closed/.test(p))) { console.log(attempt < 2 ? 'the connection to the graphics chip broke, trying again' : 'it broke again, going on without the graphics chip: about two minutes'); continue; }
+    debug([...problems].join('\n')); if (attempt < 3 && [...problems].some(p => /graphics lost|VALIDATE_STATUS false|context was destroyed|navigated or closed/.test(p))) { console.log(attempt < 2 ? 'the connection to the graphics chip broke, trying again' : 'it broke again, going on without the graphics chip: about two minutes'); continue; }
     for (const l of lines) console.log(l); for (const p of problems) console.log(`PAGE ERROR  ${p}`); console.log(`done in ${secs()}. Look at the pictures above before handing the page over.`); if (problems.size) process.exitCode = 1; return;
   }
 }
