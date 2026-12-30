@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="/*LANG*/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Wood, stone and textile scans and the garden panorama: Poly Haven (CC0). 3D engine: three.js (MIT). -->
+<title>/*TITLE*/</title>
+<style>
+  :root { --navy: #2f4063; --line: #2f406333; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; overflow: hidden; background: #f6f6f4; color: var(--navy); font: 15px/1.4 Poppins, "Segoe UI", system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: 0; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #e0a34a; outline-offset: 2px; }
+  #fade { position: fixed; inset: 0; background: #f6f6f4; opacity: 0; transition: opacity .3s; pointer-events: none; z-index: 2; }
+  #fade.on { opacity: 1; }
+  #load { position: fixed; inset: 0; display: grid; place-items: center; padding: 2rem; text-align: center; background: #f6f6f4; z-index: 3; }
+
+  #card { position: fixed; left: max(28px, env(safe-area-inset-left)); top: 26px; max-width: 300px; }
+  h1 { font-size: 25px; font-weight: 700; line-height: 1.2; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 2px solid var(--navy); }
+  h1 small { display: block; font-size: 15px; font-weight: 500; }
+  #enter, #back { border: 0; border-radius: 8px; background: var(--navy); color: #fff; font-weight: 600; padding: 10px 18px; margin-top: 14px; }
+  #enter:hover, #back:hover { background: #3d5280; }
+
+  #tags button, #where { display: flex; align-items: center; gap: 8px; text-align: left; background: #fff; border: 2px solid var(--navy); border-radius: 8px; padding: 4px 11px 4px 6px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+  #tags button { position: fixed; left: 0; top: 0; font-size: 13px; }
+  #tags button:hover { background: var(--navy); color: #fff; z-index: 1; }
+  #tags .small { padding: 1px; border-radius: 50%; } #tags .small b { width: 20px; height: 20px; font-size: 11px; } #tags .small span { display: none; }
+  #tags b, #where b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; flex: none; }
+  #tags button:hover b { background: #fff; color: var(--navy); }
+  #tags small, #where small { display: block; font-size: 12px; font-weight: 500; opacity: .8; }
+
+  #back { position: fixed; left: 20px; top: 20px; margin: 0; }
+  #where { position: fixed; left: 20px; bottom: 20px; max-width: calc(100vw - 40px); white-space: normal; }
+  #where i { font-weight: 400; opacity: .7; margin-left: 4px; }
+  #hint { position: fixed; left: 50%; top: 56%; transform: translateX(-50%); background: #2f4063e6; color: #fff; font-size: 14px; font-weight: 600; text-align: center; max-width: 90vw; padding: 5px 12px; border-radius: 8px; pointer-events: none; }
+  #hint:empty { display: none; }
+  #keys { position: fixed; right: 20px; bottom: 20px; max-width: 52vw; background: #fffd; border-radius: 8px; padding: 6px 12px; font-size: 13px; text-align: right; }
+  #dot { position: fixed; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 3px #0008; pointer-events: none; }
+  .plan :is(#back, #where, #hint, #keys, #dot), .walk :is(#card, #tags) { display: none; }
+  @media (max-width: 760px) {
+    #card { left: 16px; right: 16px; top: 14px; max-width: none; } h1 { font-size: 20px; }
+    #tags button { padding: 3px; border-radius: 50%; } #tags span { display: none; }
+    #keys { bottom: auto; top: 20px; max-width: 55vw; }
+  }
+</style>
+</head>
+<body class="plan">
+<canvas id="view" aria-label="/*MODEL*/"></canvas>
+<header id="card"><h1 id="title"></h1><p id="intro"></p><button id="enter"></button></header>
+<nav id="tags"></nav>
+<button id="back"></button>
+<div id="dot"></div><div id="hint" role="status"></div><div id="where" role="status"></div><p id="keys"></p>
+<div id="fade"></div><div id="load"></div>
+<script>/*THREE*/</script>
+<script>/*DATA*/</script>
+<script>
+/*ENGINE*/
+</script>
+</body>
+</html>

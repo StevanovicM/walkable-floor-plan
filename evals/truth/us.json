@@ -1,0 +1,24 @@
+{
+  "title": "Unit 4B", "subtitle": "1 bed · 1 bath", "units": "in", "ceiling": 108, "outer": 8, "level": 3,
+  "rooms": [
+    { "id": "1", "name": "Entry", "type": "hall", "rects": [[125,0,185,127]] },
+    { "id": "2", "name": "Kitchen", "type": "kitchen", "rects": [[0,0,120,132]] },
+    { "id": "3", "name": "Living / Dining", "type": "living", "rects": [[0,132,185,342]] },
+    { "id": "4", "name": "Bath", "type": "bath", "rects": [[190,0,286,84]] },
+    { "id": "5", "name": "W.I.C.", "type": "storage", "rects": [[291,0,340,84]] },
+    { "id": "6", "name": "Bedroom", "type": "bedroom", "rects": [[190,89,340,245]] },
+    { "id": "7", "name": "Balcony", "type": "balcony", "rects": [[193,253,340,342]] }
+  ],
+  "openings": [
+    { "type": "entrance", "at": [155,-4], "width": 36, "height": 82, "hinge": "E" }, { "type": "gap", "at": [152,129.5], "width": 42 }, { "type": "gap", "at": [122.5,90], "width": 48 },
+    { "type": "door", "at": [187.5,45], "width": 32, "height": 80, "into": 4, "hinge": "N" }, { "type": "door", "at": [187.5,108], "width": 32, "height": 80, "into": 6, "hinge": "S" }, { "type": "door", "at": [315,86.5], "width": 30, "height": 80, "into": 5, "hinge": "W" },
+    { "type": "sliding", "at": [189,298], "width": 72, "height": 82 }, { "type": "window", "at": [70,346], "width": 72, "sill": 30, "head": 84 }, { "type": "window", "at": [265,249], "width": 60, "sill": 30, "head": 84 }, { "type": "window", "at": [-4,245], "width": 60, "sill": 30, "head": 84 }
+  ],
+  "furniture": [
+    { "item": "kitchen", "wall": [[0,0],[84,0]], "hob": [60,12] }, { "item": "fridge", "wall": [102,0], "size": [34,30,70] }, { "item": "island", "center": [60,90], "size": [72,36], "faces": "N", "sink": [60,82], "stools": 3 },
+    { "item": "sofa", "wall": [0,245], "size": [84,38] }, { "item": "tv", "wall": [185,225], "size": [64,16] }, { "item": "coffee-table", "center": [68,245], "size": [30,30] }, { "item": "rug", "center": [70,245], "size": [96,72] }, { "item": "dining", "center": [120,310], "faces": 45, "size": [44,44], "round": true, "chairs": 4 },
+    { "item": "bathtub", "wall": [286,42], "size": [60,30] }, { "item": "wc", "wall": [240,0] }, { "item": "basin", "wall": [[190,84],[250,84]], "depth": 21 },
+    { "item": "wardrobe", "wall": [[300,0],[340,0]], "depth": 22 }, { "item": "bed", "wall": [340,170], "size": [60,80] }, { "item": "chest", "wall": [190,190], "size": [54,18], "tv": 43 },
+    { "item": "dining", "center": [265,300], "size": [26,26], "round": true, "chairs": { "E": 1, "W": 1 } }
+  ]
+}

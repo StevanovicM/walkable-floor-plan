@@ -1,0 +1,33 @@
+{
+  "title": "Linden Court 12", "subtitle": "2nd floor · 73 m²", "units": "cm", "ceiling": 262, "outer": 30, "north": 0, "level": 6, "view": "street",
+  "rooms": [
+    { "id": 1, "name": "Hall", "type": "hall", "rects": [[0,330,660,450]] },
+    { "id": 2, "name": "Bathroom", "type": "bath", "rects": [[0,0,190,318]] },
+    { "id": 3, "name": "Bedroom", "type": "bedroom", "rects": [[202,0,560,318]] },
+    { "id": 4, "name": "Children", "type": "bedroom", "rects": [[572,0,900,318]] },
+    { "id": 5, "name": "Kitchen", "type": "kitchen", "rects": [[672,330,900,462]] },
+    { "id": 6, "name": "Living + dining", "type": "living", "rects": [[162,462,900,800]] },
+    { "id": 7, "name": "Utility", "type": "laundry", "rects": [[0,462,150,800]] },
+    { "id": 8, "name": "Balcony", "type": "balcony", "rects": [[300,830,760,970]] }
+  ],
+  "openings": [
+    { "type": "entrance", "at": [-15,392], "width": 95, "height": 210, "hinge": "S" },
+    { "type": "door", "at": [130,324], "width": 80, "into": 2, "hinge": "E" }, { "type": "door", "at": [262,324], "width": 85, "into": 3, "hinge": "W" }, { "type": "door", "at": [614,324], "width": 80, "into": 4, "hinge": "W" },
+    { "type": "door", "at": [400,456], "width": 90, "into": 6, "hinge": "W" }, { "type": "door", "at": [85,456], "width": 80, "into": 7, "hinge": "W" },
+    { "type": "window", "at": [95,-15], "width": 60, "sill": 140, "head": 220 }, { "type": "window", "at": [380,-15], "width": 160, "sill": 90, "head": 220 }, { "type": "window", "at": [736,-15], "width": 140, "sill": 90, "head": 220 },
+    { "type": "window", "at": [75,815], "width": 80, "sill": 110, "head": 220 }, { "type": "window", "at": [230,815], "width": 90, "sill": 90, "head": 220 }, { "type": "sliding", "at": [540,815], "width": 240, "head": 225 }, { "type": "window", "at": [915,640], "width": 120, "sill": 90, "head": 220 }
+  ],
+  "furniture": [
+    { "item": "bathtub", "wall": [0,85], "size": [170,75] }, { "item": "wc", "wall": [0,215] }, { "item": "basin", "wall": [190,120], "size": [90,46] }, { "item": "towels", "wall": [190,215] },
+    { "item": "bed", "wall": [560,135], "size": [160,200] }, { "item": "wardrobe", "wall": [[320,318],[560,318]], "depth": 60 }, { "item": "chest", "wall": [202,120], "size": [120,42], "tv": 100 },
+    { "item": "bed", "wall": [900,60], "size": [90,200], "nightstands": false }, { "item": "desk", "wall": [900,205], "size": [100,60] }, { "item": "wardrobe", "wall": [[700,318],[850,318]], "depth": 58 },
+    { "item": "kitchen", "wall": [[672,330],[900,330]], "sink": [745,360] }, { "item": "kitchen", "wall": [[900,390],[900,510]], "hob": [870,460] }, { "item": "fridge", "wall": [900,541] },
+    { "item": "tv", "wall": [162,640], "size": [170,40] }, { "item": "sofa", "center": [470,640], "size": [220,92], "faces": "W" }, { "item": "coffee-table", "center": [340,640], "size": [80,80] }, { "item": "rug", "center": [350,640], "size": [240,200] },
+    { "item": "dining", "center": [690,660], "size": [85,150], "chairs": { "N": 1, "E": 1, "S": 1, "W": 1 } }, { "item": "plant", "center": [870,770], "size": [40,40,140] },
+    { "item": "washer", "wall": [0,520] }, { "item": "shelves", "wall": [0,700], "size": [140,40] },
+    { "item": "picture", "wall": [560,135], "size": [90,60] }, { "item": "rug", "center": [385,150], "size": [170,230], "faces": "E" },
+    { "item": "picture", "wall": [572,150], "size": [50,70] }, { "item": "rug", "center": [720,120], "size": [140,190], "faces": "E" },
+    { "item": "picture", "wall": [560,462], "size": [100,70] }, { "item": "plant", "center": [190,775], "size": [40,40,150] }, { "item": "picture", "wall": [330,330], "size": [50,70] }, { "item": "plant", "center": [330,945], "size": [40,40,110] },
+    { "item": "coats", "wall": [560,450] }, { "item": "mat", "center": [45,392], "size": [48,75] }, { "item": "dining", "center": [690,900], "size": [60,60], "round": true, "chairs": { "E": 1, "W": 1 } }
+  ]
+}

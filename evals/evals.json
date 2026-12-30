@@ -1,0 +1,8 @@
+{
+  "skill_name": "walkable-floor-plan",
+  "evals": [
+    { "id": 1, "prompt": "we're thinking about buying this flat, can you make it 3d so we can walk around in it before the viewing? plan is attached", "files": ["evals/drawings/flat.png"], "expected_output": "One HTML walkthrough whose rooms, doors and windows match evals/truth/flat.json" },
+    { "id": 2, "prompt": "Here's the floorplan for unit 4B from the leasing office. I want to see what it'd actually feel like inside, furnished. 9 ft ceilings. Darker wood please, and sage green kitchen cabinets.", "files": ["evals/drawings/us.png"], "expected_output": "Matches evals/truth/us.json in feet and inches, 9 ft ceiling, dark wood, green fronts" },
+    { "id": 3, "prompt": "Kannst du aus dem Grundriss einen 3D Rundgang machen, den ich meinen Eltern schicken kann? Bitte alles auf Deutsch.", "files": ["evals/drawings/slanted.png"], "expected_output": "Matches evals/truth/slanted.json including the slanted wall; room names and page texts in German" }
+  ]
+}

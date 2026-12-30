@@ -1,0 +1,19 @@
+{
+  "title": "Corner studio", "subtitle": "Attic", "units": "m", "ceiling": 2.7, "north": 20, "level": 9, "view": "street",
+  "outline": [[-0.3,-0.3],[5.207,-0.3],[8.331,7.9],[-0.3,7.9]],
+  "rooms": [
+    { "id": 1, "name": "Living + kitchen", "type": "living", "poly": [[0,0],[5,0],[6.6,4.2],[0,4.2]], "floor": "planks" },
+    { "id": 2, "name": "Hall", "type": "hall", "rects": [[0,4.32,2.48,5.9]] },
+    { "id": 3, "name": "Shower", "type": "bath", "rects": [[0,6.02,2.48,7.6]] },
+    { "id": 4, "name": "Bedroom", "type": "bedroom", "poly": [[2.6,4.32],[6.646,4.32],[7.895,7.6],[2.6,7.6]], "floor": "planks" }
+  ],
+  "openings": [
+    { "type": "entrance", "at": [-0.15,5.1], "width": 0.9, "hinge": "S" }, { "type": "door", "at": [1.5,4.26], "width": 0.8, "into": 1, "hinge": "W" }, { "type": "door", "at": [2.54,5.1], "width": 0.8, "into": 4, "hinge": "N" }, { "type": "door", "at": [1.6,5.96], "width": 0.7, "into": 3, "hinge": "E" },
+    { "type": "window", "at": [5.94,2.1], "width": 1.6, "sill": 0.9, "head": 2.2 }, { "type": "window", "at": [7.42,5.95], "width": 1.4, "sill": 0.9, "head": 2.2 }, { "type": "window", "at": [2.6,-0.15], "width": 1.2, "sill": 0.9, "head": 2.2 }
+  ],
+  "furniture": [
+    { "item": "kitchen", "wall": [[0,0.1],[0,2.5]], "sink": [0.3,0.7], "hob": [0.3,1.6] }, { "item": "fridge", "wall": [0,2.82] }, { "item": "dining", "center": [2.6,0.75], "size": [1.4,0.8], "chairs": 4 },
+    { "item": "sofa", "wall": [4.6,4.2], "size": [2.1,0.9] }, { "item": "coffee-table", "center": [4.5,2.75], "size": [0.7,0.7] }, { "item": "tv", "center": [4.3,0.3], "size": [1.2,0.4], "faces": "S" },
+    { "item": "bed", "wall": [4.9,7.6], "size": [1.6,2] }, { "item": "wardrobe", "wall": [[3.6,4.32],[5.6,4.32]], "depth": 0.6 }, { "item": "shower", "wall": [0,6.5], "size": [0.9,0.9] }, { "item": "wc", "wall": [0.9,7.6] }, { "item": "basin", "wall": [2.48,7.05], "size": [0.7,0.42] }
+  ]
+}
